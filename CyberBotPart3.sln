@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberBotPart3", "CyberBotPart3.csproj", "{0605067C-FD1B-443F-A662-737C3DDE06AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0605067C-FD1B-443F-A662-737C3DDE06AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0605067C-FD1B-443F-A662-737C3DDE06AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0605067C-FD1B-443F-A662-737C3DDE06AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0605067C-FD1B-443F-A662-737C3DDE06AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14FDE5F2-DEE3-4802-A2E6-8E8C5CB666A4}
+	EndGlobalSection
+EndGlobal
